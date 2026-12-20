@@ -35,6 +35,7 @@ jobs:
           VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Resources/Info.plist)"
           cp "dist/Keydeck-${VERSION}.dmg" dist/Keydeck.dmg
           cp "dist/Keydeck-${VERSION}.zip" dist/Keydeck.zip
+          cp "dist/安装说明.txt" dist/INSTALL.txt
           echo "VERSION=${VERSION}" >> "$GITHUB_ENV"
 
       - name: Publish GitHub Release
@@ -58,7 +59,7 @@ jobs:
             "dist/Keydeck-${VERSION}.dmg"
             "dist/Keydeck-${VERSION}.zip"
             "dist/SHA256SUMS.txt"
-            "dist/安装说明.txt"
+            "dist/INSTALL.txt"
           )
 
           if gh release view "$TAG" >/dev/null 2>&1 || [ "$EVENT_NAME" = "release" ]; then
