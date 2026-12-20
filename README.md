@@ -26,6 +26,13 @@ Keydeck 是一款原生 macOS 菜单栏小工具：把常用的 MacBook 快捷�
 
 `Keydeck.dmg` 打开后把 Keydeck 拖入 Applications；`Keydeck.zip` 解压得到 `Keydeck.app`。Release 中同时提供带版本号的安装包、`SHA256SUMS.txt` 校验和与 `INSTALL.txt` 安装说明。
 
+也可以在终端用 curl 直接下载：
+
+```bash
+curl -L -o Keydeck.dmg https://github.com/mohekouzhuxiangyu/Keydeck/releases/latest/download/Keydeck.dmg
+curl -L -o Keydeck.zip https://github.com/mohekouzhuxiangyu/Keydeck/releases/latest/download/Keydeck.zip
+```
+
 每次推送到 `main`、推送 `v*` 标签或发布 Release 时，[Release 工作流](.github/workflows/release.yml) 会自动运行测试、校验官方快捷键快照、构建 Apple Silicon / Intel 通用二进制，并把 DMG、ZIP 等附件上传到 Release。
 
 ## 安装
