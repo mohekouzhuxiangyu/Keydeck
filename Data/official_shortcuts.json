@@ -1,0 +1,2984 @@
+{
+  "generatedAt" : "2026-12-20",
+  "schemaVersion" : 1,
+  "sources" : [
+    {
+      "id" : "102650",
+      "locale" : "zh-CN",
+      "publisher" : "Apple",
+      "shortcuts" : [
+        {
+          "combo" : "Command-X",
+          "description" : "剪切所选项目并拷贝到剪贴板。",
+          "keys" : [
+            [
+              "⌘",
+              "X"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-C",
+          "description" : "将所选项目拷贝到剪贴板。这同样适用于“访达”中的文件。",
+          "keys" : [
+            [
+              "⌘",
+              "C"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-V",
+          "description" : "将剪贴板的内容粘贴到当前文稿或 App 中。这同样适用于“访达”中的文件。",
+          "keys" : [
+            [
+              "⌘",
+              "V"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-Z",
+          "description" : "撤销上一个命令。随后你可以按 Shift-Command-Z 来重做，从而反向完成撤销命令。在某些 App 中，你可以撤销和重做多个命令。",
+          "keys" : [
+            [
+              "⌘",
+              "Z"
+            ]
+          ],
+          "mentionedKeys" : [
+            [
+              "⇧",
+              "⌘",
+              "Z"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-A",
+          "description" : "选择所有项目。",
+          "keys" : [
+            [
+              "⌘",
+              "A"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-F",
+          "description" : "查找文稿中的项目或打开“查找”窗口。",
+          "keys" : [
+            [
+              "⌘",
+              "F"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-G",
+          "description" : "再次查找：查找下一处之前找到的项目。要查找上一处之前找到的项目，请按 Shift-Command-G。",
+          "keys" : [
+            [
+              "⌘",
+              "G"
+            ]
+          ],
+          "mentionedKeys" : [
+            [
+              "⇧",
+              "⌘",
+              "G"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-H",
+          "description" : "隐藏最前方 App 的窗口。要查看最前方的 App 但隐藏所有其他 App，请按 Option-Command-H。",
+          "keys" : [
+            [
+              "⌘",
+              "H"
+            ]
+          ],
+          "mentionedKeys" : [
+            [
+              "⌥",
+              "⌘",
+              "H"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-M",
+          "description" : "将最前方的窗口最小化至程序坞。要最小化最前方 App 的所有窗口，请按 Option-Command-M。",
+          "keys" : [
+            [
+              "⌘",
+              "M"
+            ]
+          ],
+          "mentionedKeys" : [
+            [
+              "⌥",
+              "⌘",
+              "M"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-O",
+          "description" : "打开所选项目，或打开一个对话框以选择要打开的文件。",
+          "keys" : [
+            [
+              "⌘",
+              "O"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-P",
+          "description" : "打开打印对话框，以便打印当前文稿。",
+          "keys" : [
+            [
+              "⌘",
+              "P"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-Q",
+          "description" : "退出当前 App。",
+          "keys" : [
+            [
+              "⌘",
+              "Q"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-S",
+          "description" : "存储当前文稿。",
+          "keys" : [
+            [
+              "⌘",
+              "S"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-T",
+          "description" : "打开新标签页。",
+          "keys" : [
+            [
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-W",
+          "description" : "关闭最前方的窗口。要关闭 App 的所有窗口，请按下 Option-Command-W。",
+          "keys" : [
+            [
+              "⌘",
+              "W"
+            ]
+          ],
+          "mentionedKeys" : [
+            [
+              "⌥",
+              "⌘",
+              "W"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Option-Command-Esc",
+          "description" : "强制退出 App。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "Esc"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-空格键 或 Option–Command–空格键",
+          "description" : "。（在某些版本的 macOS 中，如果你使用多个输入源以便用不同的语言键入内容，这些快捷键会更改输入源。了解如何更改冲突的键盘快捷键。）",
+          "keys" : [
+            [
+              "⌘",
+              "Space"
+            ],
+            [
+              "⌥",
+              "⌘",
+              "Space"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Control-Command-空格键 或 Fn-E",
+          "description" : "显示字符检视器，你可以从中选取表情符号和其他符号。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "Space"
+            ],
+            [
+              "Fn",
+              "E"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Control-Command-F",
+          "description" : "以全屏模式使用 App 或停止以全屏模式使用 App（如果 App 支持）。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "F"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "空格键",
+          "description" : "使用“快速查看”来预览所选项目。",
+          "keys" : [
+            [
+              "Space"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-Tab",
+          "description" : "在多个打开的 App 之间切换到下一个最近使用的 App。",
+          "keys" : [
+            [
+              "⌘",
+              "Tab"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-重音符 (`)",
+          "description" : "在你当前所用 App 的各个窗口之间切换。（第二个按键上的字符因键盘而异。这个按键通常在 Tab 键上方，数字 1 的左侧。）",
+          "keys" : [
+            [
+              "⌘",
+              "`"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Shift-Command-5",
+          "description" : "在 macOS Mojave 或更高版本中，截屏或录屏。也可以使用 Shift-Command-3 或 Shift-Command-4 来截屏。进一步了解截屏。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "5"
+            ]
+          ],
+          "mentionedKeys" : [
+            [
+              "⇧",
+              "⌘",
+              "3"
+            ],
+            [
+              "⇧",
+              "⌘",
+              "4"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Shift-Command-N",
+          "description" : "在“访达”中创建一个新的空文件夹。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "N"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Control-Command-N",
+          "description" : "创建一个包含当前所选项目的新文件夹。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "N"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Command-逗号 (,)",
+          "description" : "打开最前方 App 的设置（偏好设置）。",
+          "keys" : [
+            [
+              "⌘",
+              ","
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "Fn-Q",
+          "description" : "创建快速备忘录。",
+          "keys" : [
+            [
+              "Fn",
+              "Q"
+            ]
+          ],
+          "section" : "剪切、拷贝、粘贴和其他常用快捷键"
+        },
+        {
+          "combo" : "电源按钮",
+          "description" : "按下可将 Mac 开机或将 Mac 从睡眠状态唤醒。",
+          "keys" : [
+            [
+              "power"
+            ]
+          ],
+          "section" : "睡眠、退出登录和关机快捷键"
+        },
+        {
+          "combo" : "Control–Shift–电源按钮",
+          "description" : "在没有配备触控 ID 的内建键盘上，将显示器置于睡眠状态。",
+          "keys" : [
+            [
+              "⌃",
+              "⇧",
+              "power"
+            ]
+          ],
+          "section" : "睡眠、退出登录和关机快捷键"
+        },
+        {
+          "combo" : "Control–电源按钮",
+          "description" : "在没有配备触控 ID 的内建键盘上，显示一个对话框，询问你要让 Mac 重新启动、睡眠还是关机。",
+          "keys" : [
+            [
+              "⌃",
+              "power"
+            ]
+          ],
+          "section" : "睡眠、退出登录和关机快捷键"
+        },
+        {
+          "combo" : "Control–Command–电源按钮",
+          "description" : "在没有配备触控 ID 的内建键盘上，强制 Mac 重新启动，系统不会提示你存储任何已打开且未存储的文稿。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "power"
+            ]
+          ],
+          "section" : "睡眠、退出登录和关机快捷键"
+        },
+        {
+          "combo" : "Control–Option–Command–电源按钮",
+          "description" : "在没有配备触控 ID 的内建键盘上，退出所有 App，然后将 Mac 关机。如果任何已打开的文稿有未存储的更改，系统会询问你要不要存储这些更改。这相当于从苹果菜单  中选取重新启动。",
+          "keys" : [
+            [
+              "⌃",
+              "⌥",
+              "⌘",
+              "power"
+            ]
+          ],
+          "section" : "睡眠、退出登录和关机快捷键"
+        },
+        {
+          "combo" : "Control-Command-Q",
+          "description" : "锁定屏幕。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "Q"
+            ]
+          ],
+          "section" : "睡眠、退出登录和关机快捷键"
+        },
+        {
+          "combo" : "Shift-Command-Q",
+          "description" : "退出登录你的 macOS 用户账户。系统将提示你进行确认。要在不确认的情况下立即退出登录，请按下 Option-Shift-Command-Q。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "Q"
+            ]
+          ],
+          "mentionedKeys" : [
+            [
+              "⌥",
+              "⇧",
+              "⌘",
+              "Q"
+            ]
+          ],
+          "section" : "睡眠、退出登录和关机快捷键"
+        },
+        {
+          "combo" : "按住 Option 键",
+          "description" : "从苹果菜单  中选取“退出登录”、“关机”或“重新启动”：在不显示确认对话框的情况下完成相应操作。",
+          "keys" : [
+
+          ],
+          "section" : "睡眠、退出登录和关机快捷键"
+        },
+        {
+          "combo" : "Command-D",
+          "description" : "复制所选文件。",
+          "keys" : [
+            [
+              "⌘",
+              "D"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-E",
+          "description" : "推出所选磁盘或宗卷。",
+          "keys" : [
+            [
+              "⌘",
+              "E"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-F",
+          "description" : "在“访达”窗口中启动“聚焦”搜索。",
+          "keys" : [
+            [
+              "⌘",
+              "F"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-I",
+          "description" : "显示所选文件的“显示简介”窗口。",
+          "keys" : [
+            [
+              "⌘",
+              "I"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-R",
+          "description" : "(1) 如果在“访达”中选择了某个替身：显示所选替身对应的原始文件。(2) 在某些 App（如“日历”或 Safari 浏览器）中，刷新或重新载入页面。(3) 在“软件更新”中，再次检查有没有软件更新。",
+          "keys" : [
+            [
+              "⌘",
+              "R"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-C",
+          "description" : "打开“电脑”窗口。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "C"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-D",
+          "description" : "打开“桌面”文件夹。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "D"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-F",
+          "description" : "打开“最近使用”窗口，其中会显示你最近查看或更改过的所有文件。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "F"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-G",
+          "description" : "打开“前往文件夹”窗口。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "G"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-H",
+          "description" : "打开当前 macOS 用户账户的个人文件夹。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "H"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-I",
+          "description" : "打开 iCloud 云盘。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "I"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-K",
+          "description" : "打开“网络”窗口。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "K"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Command-L",
+          "description" : "打开“下载”文件夹。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "L"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-N",
+          "description" : "新建文件夹。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "N"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-O",
+          "description" : "打开“文稿”文件夹。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "O"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-P",
+          "description" : "在“访达”窗口中显示或隐藏预览面板。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "P"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-R",
+          "description" : "打开“隔空投送”窗口。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "R"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-T",
+          "description" : "显示或隐藏“访达”窗口中的标签页栏。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Control-Shift-Command-T",
+          "description" : "将所选的“访达”项目添加到程序坞（OS X Mavericks 或更高版本）。",
+          "keys" : [
+            [
+              "⌃",
+              "⇧",
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Control-Shift",
+          "description" : "在访问程序坞时按住，可使用或停止使用程序坞放大功能。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-U",
+          "description" : "打开“实用工具”文件夹。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "U"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Command-D",
+          "description" : "显示或隐藏程序坞。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "D"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Control-Command-T",
+          "description" : "将所选项目添加到边栏（OS X Mavericks 或更高版本）。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Command-P",
+          "description" : "隐藏或显示“访达”窗口中的路径栏。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "P"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Command-S",
+          "description" : "隐藏或显示“访达”窗口中的边栏。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "S"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command–斜线 (/)",
+          "description" : "隐藏或显示“访达”窗口中的状态栏。",
+          "keys" : [
+            [
+              "⌘",
+              "/"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-J",
+          "description" : "显示“显示”选项。",
+          "keys" : [
+            [
+              "⌘",
+              "J"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-K",
+          "description" : "打开“连接服务器”窗口。",
+          "keys" : [
+            [
+              "⌘",
+              "K"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Control-Command-A",
+          "description" : "为所选项目制作替身。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "A"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-N",
+          "description" : "打开一个新的“访达”窗口。",
+          "keys" : [
+            [
+              "⌘",
+              "N"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Command-N",
+          "description" : "新建一个智能文件夹。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "N"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-T",
+          "description" : "在当前“访达”窗口中只打开了一个标签页时，显示或隐藏标签页栏。",
+          "keys" : [
+            [
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Command-T",
+          "description" : "在当前“访达”窗口中只打开了一个标签页时，显示或隐藏工具栏。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Command-V",
+          "description" : "将剪贴板中的文件从原始位置移动到当前位置。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "V"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-Y",
+          "description" : "使用“快速查看”预览所选文件。",
+          "keys" : [
+            [
+              "⌘",
+              "Y"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Command-Y",
+          "description" : "快速查看所选文件的幻灯片放映。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "Y"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-1",
+          "description" : "以图标方式显示“访达”窗口中的项目。",
+          "keys" : [
+            [
+              "⌘",
+              "1"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-2",
+          "description" : "以列表方式显示“访达”窗口中的项目。",
+          "keys" : [
+            [
+              "⌘",
+              "2"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-3",
+          "description" : "以分栏方式显示“访达”窗口中的项目。",
+          "keys" : [
+            [
+              "⌘",
+              "3"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-4",
+          "description" : "以画廊方式显示“访达”窗口中的项目。",
+          "keys" : [
+            [
+              "⌘",
+              "4"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-左中括号 ([)",
+          "description" : "前往上一个文件夹。",
+          "keys" : [
+            [
+              "⌘",
+              "["
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-右中括号 (])",
+          "description" : "前往下一个文件夹。",
+          "keys" : [
+            [
+              "⌘",
+              "]"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-上箭头",
+          "description" : "打开包含当前文件夹的文件夹。",
+          "keys" : [
+            [
+              "⌘",
+              "↑"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Control-Command-上箭头",
+          "description" : "在一个新窗口中打开包含当前文件夹的文件夹。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "↑"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-下箭头",
+          "description" : "打开所选项目。",
+          "keys" : [
+            [
+              "⌘",
+              "↓"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "右箭头",
+          "description" : "打开所选文件夹。这个快捷键仅在列表视图中有效。",
+          "keys" : [
+            [
+              "→"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "左箭头",
+          "description" : "关闭所选文件夹。这个快捷键仅在列表视图中有效。",
+          "keys" : [
+            [
+              "←"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-Delete",
+          "description" : "将所选项目移到废纸篓。",
+          "keys" : [
+            [
+              "⌘",
+              "⌫"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-Delete",
+          "description" : "清倒废纸篓。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "⌫"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Shift-Command-Delete",
+          "description" : "清倒废纸篓而不显示确认对话框。",
+          "keys" : [
+            [
+              "⌥",
+              "⇧",
+              "⌘",
+              "⌫"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-调低亮度键",
+          "description" : "当 Mac 连接到多台显示器时，打开或关闭视频镜像功能。",
+          "keys" : [
+            [
+              "⌘",
+              "F1"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option–调高亮度键",
+          "description" : "打开“显示器”设置。这个快捷键可与任一亮度键搭配使用。",
+          "keys" : [
+            [
+              "⌥",
+              "F2"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Control-调高亮度键 或 Control-调低亮度键",
+          "description" : "更改外接显示器的亮度（如果显示器支持）。",
+          "keys" : [
+            [
+              "⌃",
+              "F2"
+            ],
+            [
+              "⌃",
+              "F1"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Shift-调高亮度键 或 Option-Shift-调低亮度键",
+          "description" : "以较小的幅度调节显示器亮度。如果你的显示器支持，可以将 Control 键添加到这个快捷键，以便在外接显示器上进行调节。",
+          "keys" : [
+            [
+              "⌥",
+              "⇧",
+              "F2"
+            ],
+            [
+              "⌥",
+              "⇧",
+              "F1"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option–调度中心键",
+          "description" : "打开“调度中心”设置。",
+          "keys" : [
+            [
+              "⌥",
+              "F3"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command– 调度中心 或 Fn-H 或 Fn-F11",
+          "description" : "显示桌面。",
+          "keys" : [
+            [
+              "⌘",
+              "F3"
+            ],
+            [
+              "Fn",
+              "H"
+            ],
+            [
+              "Fn",
+              "F11"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Control–上箭头",
+          "description" : "打开“调度中心”。",
+          "keys" : [
+            [
+              "⌃",
+              "↑"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Control–下箭头",
+          "description" : "显示最前方 App 的所有窗口。",
+          "keys" : [
+            [
+              "⌃",
+              "↓"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option–调高音量键",
+          "description" : "打开“声音”设置。这个快捷键可与任一音量键搭配使用。",
+          "keys" : [
+            [
+              "⌥",
+              "F12"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Shift-调高音量键 或 Option-Shift-调低音量键",
+          "description" : "以较小的幅度调节音量。",
+          "keys" : [
+            [
+              "⌥",
+              "⇧",
+              "F12"
+            ],
+            [
+              "⌥",
+              "⇧",
+              "F11"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option–键盘调高亮度键",
+          "description" : "打开“键盘”设置。这个快捷键可与任一键盘亮度键搭配使用。",
+          "keys" : [
+            [
+              "⌥",
+              "F6"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Option-Shift-键盘调高亮度键 或 Option-Shift-键盘调低亮度键",
+          "description" : "以较小的幅度调节键盘亮度。",
+          "keys" : [
+            [
+              "⌥",
+              "⇧",
+              "F6"
+            ],
+            [
+              "⌥",
+              "⇧",
+              "F5"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "按住 Option 键连按",
+          "description" : "在单独的窗口中打开项目，然后关闭原始窗口。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "按住 Command 键连按",
+          "description" : "在单独的标签页或窗口中打开文件夹。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "按住 Command 键拖移到另一个宗卷",
+          "description" : "将拖移的项目移到另一个宗卷，而不是拷贝它。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "按住 Option 键拖移",
+          "description" : "拷贝拖移的项目。拖移项目时，指针会发生变化。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "按住 Option-Command 键拖移",
+          "description" : "为拖移的项目制作替身。拖移项目时，指针会发生变化。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "按住 Option 键点按开合三角",
+          "description" : "打开所选文件夹内的所有文件夹。这个快捷键仅在列表视图中有效。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "按住 Command 键点按窗口标题",
+          "description" : "查看包含当前文件夹的文件夹。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "按住 Command 或 Shift 键选择项目",
+          "description" : "在“访达”中选择多个项目。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Fn-A",
+          "description" : "显示或隐藏程序坞。",
+          "keys" : [
+            [
+              "Fn",
+              "A"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Fn-C",
+          "description" : "显示或隐藏“控制中心”。",
+          "keys" : [
+            [
+              "Fn",
+              "C"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Fn-D",
+          "description" : "开始或停止听写。你或许可以在“键盘”设置中设置不同的听写快捷键。",
+          "keys" : [
+            [
+              "Fn",
+              "D"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Fn-N",
+          "description" : "显示或隐藏“通知中心”。",
+          "keys" : [
+            [
+              "Fn",
+              "N"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Fn-Shift-A",
+          "description" : "显示或隐藏 App（macOS Tahoe 26 或更高版本）或启动台（较低版本的 macOS）。",
+          "keys" : [
+            [
+              "⇧",
+              "Fn",
+              "A"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Fn-Fn",
+          "description" : "打开字符检视器。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command + Command（连按两次）",
+          "description" : "打开或关闭“通过键入使用 Siri”（Siri 经典）。",
+          "keys" : [
+
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-6",
+          "description" : "在 macOS 27 Golden Gate 或更高版本中，如果 Siri AI (Beta) 已打开，可向 Siri 询问有关所选区域的信息。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "6"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Shift-Command-空格键",
+          "description" : "在 macOS 27 Golden Gate 或更高版本中，如果 Siri AI (Beta) 已打开，可向 Siri 询问有关当前窗口的信息。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "Space"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Control–空格键 或 Control–Option–空格键",
+          "description" : "如果你使用多个输入源以便用不同的语言键入内容，这些快捷键用于选择上一个或下一个输入源。2",
+          "keys" : [
+            [
+              "⌃",
+              "Space"
+            ],
+            [
+              "⌃",
+              "⌥",
+              "Space"
+            ]
+          ],
+          "section" : "“访达”和系统快捷键"
+        },
+        {
+          "combo" : "Command-B",
+          "description" : "以粗体显示所选文本，或者打开或关闭粗体显示功能。",
+          "keys" : [
+            [
+              "⌘",
+              "B"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-I",
+          "description" : "以斜体显示所选文本，或者打开或关闭斜体显示功能。",
+          "keys" : [
+            [
+              "⌘",
+              "I"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-K",
+          "description" : "添加网页链接。",
+          "keys" : [
+            [
+              "⌘",
+              "K"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-U",
+          "description" : "对所选文本加下划线，或者打开或关闭加下划线功能。",
+          "keys" : [
+            [
+              "⌘",
+              "U"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-T",
+          "description" : "显示或隐藏“字体”窗口。",
+          "keys" : [
+            [
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-D",
+          "description" : "从“打开”对话框或“存储”对话框内选择“桌面”文件夹。",
+          "keys" : [
+            [
+              "⌘",
+              "D"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-Command-D",
+          "description" : "显示或隐藏所选字词的定义。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "D"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-冒号 (:)",
+          "description" : "显示“拼写和语法”窗口。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              ":"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-分号 (;)",
+          "description" : "查找文稿中拼写错误的字词。",
+          "keys" : [
+            [
+              "⌘",
+              ";"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Delete",
+          "description" : "删除插入点左边的字词。",
+          "keys" : [
+            [
+              "⌥",
+              "⌫"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-H",
+          "description" : "删除插入点左边的字符。也可以使用 Delete 键。",
+          "keys" : [
+            [
+              "⌃",
+              "H"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-D",
+          "description" : "删除插入点右边的字符。也可以使用 Fn-Delete。",
+          "keys" : [
+            [
+              "⌃",
+              "D"
+            ]
+          ],
+          "mentionedKeys" : [
+            [
+              "Fn",
+              "⌫"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Fn-Delete",
+          "description" : "在没有向前删除键的键盘上向前删除。也可以使用 Control-D。",
+          "keys" : [
+            [
+              "Fn",
+              "⌫"
+            ]
+          ],
+          "mentionedKeys" : [
+            [
+              "⌃",
+              "D"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-K 或 Control-Y",
+          "description" : "将这个剪贴板的内容粘贴到同一个 App 中。",
+          "keys" : [
+            [
+              "⌃",
+              "K"
+            ],
+            [
+              "⌃",
+              "Y"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Fn-上箭头",
+          "description" : "Page Up：向上滚动一页。",
+          "keys" : [
+            [
+              "Fn",
+              "↑"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Fn-下箭头",
+          "description" : "Page Down：向下滚动一页。",
+          "keys" : [
+            [
+              "Fn",
+              "↓"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Fn-左箭头",
+          "description" : "Home：滚动到文稿开头。",
+          "keys" : [
+            [
+              "Fn",
+              "←"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Fn-右箭头",
+          "description" : "End：滚动到文稿末尾。",
+          "keys" : [
+            [
+              "Fn",
+              "→"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-上箭头",
+          "description" : "将插入点移至文稿开头。",
+          "keys" : [
+            [
+              "⌘",
+              "↑"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-下箭头",
+          "description" : "将插入点移至文稿末尾。",
+          "keys" : [
+            [
+              "⌘",
+              "↓"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-左箭头",
+          "description" : "将插入点移至当前行的行首。",
+          "keys" : [
+            [
+              "⌘",
+              "←"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-右箭头",
+          "description" : "将插入点移至当前行的行尾。",
+          "keys" : [
+            [
+              "⌘",
+              "→"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-左箭头",
+          "description" : "将插入点移至上一字词的词首。",
+          "keys" : [
+            [
+              "⌥",
+              "←"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-右箭头",
+          "description" : "将插入点移至下一字词的词尾。",
+          "keys" : [
+            [
+              "⌥",
+              "→"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-上箭头",
+          "description" : "选中插入点与文稿开头之间的文本。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "↑"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-下箭头",
+          "description" : "选中插入点与文稿末尾之间的文本。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "↓"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-左箭头",
+          "description" : "选中插入点与当前行行首之间的文本。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "←"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-右箭头",
+          "description" : "选中插入点与当前行行尾之间的文本。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "→"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-上箭头",
+          "description" : "将文本选择范围扩展到上一行相同水平位置的最近字符处。",
+          "keys" : [
+            [
+              "⇧",
+              "↑"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-下箭头",
+          "description" : "将文本选择范围扩展到下一行相同水平位置的最近字符处。",
+          "keys" : [
+            [
+              "⇧",
+              "↓"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-左箭头",
+          "description" : "将文本选择范围向左扩展一个字符。",
+          "keys" : [
+            [
+              "⇧",
+              "←"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-右箭头",
+          "description" : "将文本选择范围向右扩展一个字符。",
+          "keys" : [
+            [
+              "⇧",
+              "→"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Shift-上箭头",
+          "description" : "将文本选择范围扩展到当前段落的段首，再按一次则扩展到下一段落的段首。",
+          "keys" : [
+            [
+              "⌥",
+              "⇧",
+              "↑"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Shift-下箭头",
+          "description" : "将文本选择范围扩展到当前段落的段尾，再按一次则扩展到下一段落的段尾。",
+          "keys" : [
+            [
+              "⌥",
+              "⇧",
+              "↓"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Shift-左箭头",
+          "description" : "将文本选择范围扩展到当前字词的词首，再按一次则扩展到下一字词的词首。",
+          "keys" : [
+            [
+              "⌥",
+              "⇧",
+              "←"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Shift-右箭头",
+          "description" : "将文本选择范围扩展到当前字词的词尾，再按一次则扩展到下一字词的词尾。",
+          "keys" : [
+            [
+              "⌥",
+              "⇧",
+              "→"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-A",
+          "description" : "移至行或段落的开头。",
+          "keys" : [
+            [
+              "⌃",
+              "A"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-E",
+          "description" : "移至行或段落的末尾。",
+          "keys" : [
+            [
+              "⌃",
+              "E"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-F",
+          "description" : "向前移动一个字符。",
+          "keys" : [
+            [
+              "⌃",
+              "F"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-B",
+          "description" : "向后移动一个字符。",
+          "keys" : [
+            [
+              "⌃",
+              "B"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-L",
+          "description" : "将光标或所选内容置于可见区域中央。",
+          "keys" : [
+            [
+              "⌃",
+              "L"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-P",
+          "description" : "上移一行。",
+          "keys" : [
+            [
+              "⌃",
+              "P"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-N",
+          "description" : "下移一行。",
+          "keys" : [
+            [
+              "⌃",
+              "N"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-O",
+          "description" : "在插入点后新插入一行。",
+          "keys" : [
+            [
+              "⌃",
+              "O"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-T",
+          "description" : "将插入点后面的字符与插入点前面的字符交换。",
+          "keys" : [
+            [
+              "⌃",
+              "T"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-左花括号 ({)",
+          "description" : "左对齐。",
+          "keys" : [
+            [
+              "⌘",
+              "{"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Command-右花括号 (})",
+          "description" : "右对齐。",
+          "keys" : [
+            [
+              "⌘",
+              "}"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-竖线 (|)",
+          "description" : "居中对齐。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "|"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Command-F",
+          "description" : "前往搜索栏。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "F"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Command-T",
+          "description" : "显示或隐藏 App 中的工具栏。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Command-C",
+          "description" : "拷贝样式：将所选项目的格式设置拷贝到剪贴板。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "C"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Command-V",
+          "description" : "粘贴样式：将拷贝的样式应用到所选项目。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "V"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Shift-Command-V",
+          "description" : "粘贴并匹配样式：对粘贴在某一内容中的项目应用周围内容的样式。",
+          "keys" : [
+            [
+              "⌥",
+              "⇧",
+              "⌘",
+              "V"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Option-Command-I",
+          "description" : "显示或隐藏检查器窗口。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "I"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-P",
+          "description" : "页面设置：显示用于选择文稿设置的窗口。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "P"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-S",
+          "description" : "显示“保存为”对话框或复制当前文稿。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "S"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-减号 (-)",
+          "description" : "缩小所选项目。",
+          "keys" : [
+
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-加号 (+)",
+          "description" : "放大所选项目。Command-等号 (=) 可实现相同的功能。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "+"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Shift-Command-问号 (?)",
+          "description" : "打开“帮助”菜单。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "?"
+            ]
+          ],
+          "section" : "文本编辑快捷键"
+        },
+        {
+          "combo" : "Control-Option-Command-8",
+          "description" : "反转颜色。",
+          "keys" : [
+            [
+              "⌃",
+              "⌥",
+              "⌘",
+              "8"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-Option-Command-逗号 (,) 或 Control-Option-Command-句点 (.)",
+          "description" : "降低对比度和增强对比度。",
+          "keys" : [
+            [
+              "⌃",
+              "⌥",
+              "⌘",
+              ","
+            ],
+            [
+              "⌃",
+              "⌥",
+              "⌘",
+              "."
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-F2 或 Fn-Control-F2",
+          "description" : "将焦点移到菜单栏。",
+          "keys" : [
+            [
+              "⌃",
+              "F2"
+            ],
+            [
+              "⌃",
+              "Fn",
+              "F2"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-F3 或 Fn-Control-F3",
+          "description" : "将焦点移到程序坞。",
+          "keys" : [
+            [
+              "⌃",
+              "F3"
+            ],
+            [
+              "⌃",
+              "Fn",
+              "F3"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-F4 或 Fn-Control-F4",
+          "description" : "将焦点移到活跃窗口或下一个窗口。",
+          "keys" : [
+            [
+              "⌃",
+              "F4"
+            ],
+            [
+              "⌃",
+              "Fn",
+              "F4"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-F5 或 Fn-Control-F5",
+          "description" : "将焦点移到窗口工具栏。",
+          "keys" : [
+            [
+              "⌃",
+              "F5"
+            ],
+            [
+              "⌃",
+              "Fn",
+              "F5"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-F6 或 Fn-Control-F6",
+          "description" : "将焦点移到浮动窗口。",
+          "keys" : [
+            [
+              "⌃",
+              "F6"
+            ],
+            [
+              "⌃",
+              "Fn",
+              "F6"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-Shift-F6",
+          "description" : "将焦点移到上一个面板。",
+          "keys" : [
+            [
+              "⌃",
+              "⇧",
+              "F6"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-F7 或 Fn-Control-F7",
+          "description" : "更改 Tab 键移动焦点的方式——浏览屏幕上的所有控制，或仅浏览文本框和列表。",
+          "keys" : [
+            [
+              "⌃",
+              "F7"
+            ],
+            [
+              "⌃",
+              "Fn",
+              "F7"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-F8 或 Fn-Control-F8",
+          "description" : "将焦点移到菜单栏中的状态菜单.",
+          "keys" : [
+            [
+              "⌃",
+              "F8"
+            ],
+            [
+              "⌃",
+              "Fn",
+              "F8"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Command–重音符 (`)",
+          "description" : "激活最前方 App 中下一个打开的窗口。",
+          "keys" : [
+            [
+              "⌘",
+              "`"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Shift–Command–重音符 (`)",
+          "description" : "激活最前方 App 中上一个打开的窗口.",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "`"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Option–Command–重音符 (`)",
+          "description" : "将焦点移到窗口抽屉。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "`"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Tab 或 Shift-Tab",
+          "description" : "移到下一个控制，移到上一个控制。",
+          "keys" : [
+            [
+              "Tab"
+            ],
+            [
+              "⇧",
+              "Tab"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-Tab",
+          "description" : "选定文本栏时移到下一个控制。",
+          "keys" : [
+            [
+              "⌃",
+              "Tab"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control-Shift-Tab",
+          "description" : "移到上一组控制。",
+          "keys" : [
+            [
+              "⌃",
+              "⇧",
+              "Tab"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "箭头键",
+          "description" : "移到列表、标签页组或菜单中的相邻项，或移动滑块和调整器（上箭头可增大值，下箭头可减小值）",
+          "keys" : [
+
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Control–箭头键",
+          "description" : "移到与文本栏相邻的控制。",
+          "keys" : [
+
+          ],
+          "section" : "辅助功能快捷键"
+        },
+        {
+          "combo" : "Option-Command-F5 或 连按三下触控 ID",
+          "description" : "显示“辅助功能快捷键”面板。",
+          "keys" : [
+            [
+              "⌥",
+              "⌘",
+              "F5"
+            ]
+          ],
+          "section" : "辅助功能快捷键"
+        }
+      ],
+      "title" : "Mac 键盘快捷键",
+      "updated" : "2026-09-15",
+      "url" : "https://support.apple.com/zh-cn/102650"
+    },
+    {
+      "id" : "safari",
+      "locale" : "zh-CN",
+      "publisher" : "Apple",
+      "shortcuts" : [
+        {
+          "combo" : "Command-F",
+          "description" : "搜索当前网页",
+          "keys" : [
+            [
+              "⌘",
+              "F"
+            ]
+          ],
+          "section" : "当前网页"
+        },
+        {
+          "combo" : "Command-L",
+          "description" : "选择智能搜索栏",
+          "keys" : [
+            [
+              "⌘",
+              "L"
+            ]
+          ],
+          "section" : "当前网页"
+        },
+        {
+          "combo" : "Command-P",
+          "description" : "打印当前网页",
+          "keys" : [
+            [
+              "⌘",
+              "P"
+            ]
+          ],
+          "section" : "当前网页"
+        },
+        {
+          "combo" : "Command-C",
+          "description" : "拷贝所选项目",
+          "keys" : [
+            [
+              "⌘",
+              "C"
+            ]
+          ],
+          "section" : "当前网页"
+        },
+        {
+          "combo" : "Command-V",
+          "description" : "粘贴最近拷贝的项目",
+          "keys" : [
+            [
+              "⌘",
+              "V"
+            ]
+          ],
+          "section" : "当前网页"
+        },
+        {
+          "combo" : "Shift-Command-\\",
+          "description" : "显示标签页概览",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "\\"
+            ]
+          ],
+          "section" : "标签页"
+        },
+        {
+          "combo" : "Control-Tab 或 Shift-Command-]",
+          "description" : "前往下一个标签页",
+          "keys" : [
+            [
+              "⌃",
+              "Tab"
+            ],
+            [
+              "⇧",
+              "⌘",
+              "]"
+            ]
+          ],
+          "section" : "标签页"
+        },
+        {
+          "combo" : "Control-Shift-Tab 或 Shift-Command -[",
+          "description" : "前往上一个标签页",
+          "keys" : [
+            [
+              "⌃",
+              "⇧",
+              "Tab"
+            ],
+            [
+              "⇧",
+              "⌘",
+              "["
+            ]
+          ],
+          "section" : "标签页"
+        },
+        {
+          "combo" : "Command-1 到 Command-8",
+          "description" : "选择前八个标签页中的一个",
+          "keys" : [
+            [
+              "⌘",
+              "1"
+            ],
+            [
+              "⌘",
+              "2"
+            ],
+            [
+              "⌘",
+              "3"
+            ],
+            [
+              "⌘",
+              "4"
+            ],
+            [
+              "⌘",
+              "5"
+            ],
+            [
+              "⌘",
+              "6"
+            ],
+            [
+              "⌘",
+              "7"
+            ],
+            [
+              "⌘",
+              "8"
+            ]
+          ],
+          "section" : "标签页"
+        },
+        {
+          "combo" : "Command-9",
+          "description" : "选择最后一个标签页",
+          "keys" : [
+            [
+              "⌘",
+              "9"
+            ]
+          ],
+          "section" : "标签页"
+        },
+        {
+          "combo" : "Command-W",
+          "description" : "关闭活跃的标签页",
+          "keys" : [
+            [
+              "⌘",
+              "W"
+            ]
+          ],
+          "section" : "标签页"
+        },
+        {
+          "combo" : "Shift-Command-T",
+          "description" : "重新打开上次关闭的标签页",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "标签页"
+        },
+        {
+          "combo" : "Shift-Command-H",
+          "description" : "前往主页",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "H"
+            ]
+          ],
+          "section" : "设置"
+        },
+        {
+          "combo" : "Command-,",
+          "description" : "更改 Safari 浏览器设置",
+          "keys" : [
+            [
+              "⌘",
+              ","
+            ]
+          ],
+          "section" : "设置"
+        },
+        {
+          "combo" : "Command-[",
+          "description" : "返回上一个网页",
+          "keys" : [
+            [
+              "⌘",
+              "["
+            ]
+          ],
+          "section" : "历史记录"
+        },
+        {
+          "combo" : "Command-]",
+          "description" : "前往下一个网页",
+          "keys" : [
+            [
+              "⌘",
+              "]"
+            ]
+          ],
+          "section" : "历史记录"
+        },
+        {
+          "combo" : "Command-`（Tab 键上方）",
+          "description" : "切换到另一个 Safari 浏览器窗口",
+          "keys" : [
+            [
+              "⌘",
+              "`"
+            ]
+          ],
+          "section" : "窗口"
+        },
+        {
+          "combo" : "Shift-Command-T",
+          "description" : "重新打开上次关闭的窗口",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "T"
+            ]
+          ],
+          "section" : "窗口"
+        },
+        {
+          "combo" : "Control-Command-2",
+          "description" : "显示或隐藏阅读列表边栏",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "2"
+            ]
+          ],
+          "section" : "阅读列表"
+        },
+        {
+          "combo" : "Shift-Command-D",
+          "description" : "添加当前网页",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "D"
+            ]
+          ],
+          "section" : "阅读列表"
+        },
+        {
+          "combo" : "Shift-Command-R",
+          "description" : "打开阅读器",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "R"
+            ]
+          ],
+          "section" : "阅读列表"
+        },
+        {
+          "combo" : "Control-Command-1",
+          "description" : "显示或隐藏书签边栏",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "1"
+            ]
+          ],
+          "section" : "书签边栏和书签视图"
+        },
+        {
+          "combo" : "上箭头键或下箭头键",
+          "description" : "选择下一个书签或文件夹",
+          "keys" : [
+            [
+              "↑"
+            ],
+            [
+              "↓"
+            ]
+          ],
+          "section" : "书签边栏和书签视图"
+        },
+        {
+          "combo" : "空格键",
+          "description" : "打开所选书签",
+          "keys" : [
+            [
+              "Space"
+            ]
+          ],
+          "section" : "书签边栏和书签视图"
+        },
+        {
+          "combo" : "空格键或右箭头键",
+          "description" : "打开所选文件夹",
+          "keys" : [
+            [
+              "Space"
+            ],
+            [
+              "→"
+            ]
+          ],
+          "section" : "书签边栏和书签视图"
+        },
+        {
+          "combo" : "空格键或左箭头键",
+          "description" : "关闭所选文件夹",
+          "keys" : [
+            [
+              "Space"
+            ],
+            [
+              "←"
+            ]
+          ],
+          "section" : "书签边栏和书签视图"
+        }
+      ],
+      "title" : "Mac 上 Safari 浏览器中的键盘快捷键和手势",
+      "updated" : "2026-11-20",
+      "url" : "https://support.apple.com/zh-cn/guide/safari/cpsh003/mac"
+    },
+    {
+      "id" : "102646",
+      "locale" : "zh-CN",
+      "publisher" : "Apple",
+      "shortcuts" : [
+        {
+          "combo" : "Shift-Command-3",
+          "description" : "要截屏，请同时按下再松开以下三个按键：Shift、Command 和 3。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "3"
+            ]
+          ],
+          "section" : "捕捉整个屏幕"
+        },
+        {
+          "combo" : "Shift-Command-4",
+          "description" : "同时按下再松开以下三个按键：Shift、Command 和 4。指针会变成十字线。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "4"
+            ]
+          ],
+          "section" : "捕捉屏幕上的某一部分"
+        },
+        {
+          "combo" : "Shift-Command-4",
+          "description" : "同时按下再松开以下三个按键：Shift、Command 和 4。然后按下再松开空格键。指针会变为相机图标。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "4"
+            ]
+          ],
+          "section" : "捕捉窗口或菜单"
+        },
+        {
+          "combo" : "Shift-Command-5",
+          "description" : "在 macOS Mojave 10.14 或更高版本中，你还可以使用“截屏”App 来截屏。要打开这个 App，请按下 Shift-Command-5。或者在“应用程序”文件夹的“实用工具”文件夹中找到“截屏”App。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "5"
+            ]
+          ],
+          "section" : "使用“截屏”App 捕捉"
+        },
+        {
+          "combo" : "Control-Shift-Command-3",
+          "description" : "要将截屏保存到剪贴板，而不是桌面，请按住 Control 键点按屏幕角落出现的截屏缩略图，然后从出现的快捷菜单中选取“保存到剪贴板”。或者，按下 Control 键并按下用于截屏的其他按键。例如，按下 Control-Shift-Command-3，而不是按下 Shift-Command-3。",
+          "keys" : [
+            [
+              "⌃",
+              "⇧",
+              "⌘",
+              "3"
+            ]
+          ],
+          "section" : "查找截屏"
+        },
+        {
+          "combo" : "Shift-Command-3",
+          "description" : "要将截屏保存到剪贴板，而不是桌面，请按住 Control 键点按屏幕角落出现的截屏缩略图，然后从出现的快捷菜单中选取“保存到剪贴板”。或者，按下 Control 键并按下用于截屏的其他按键。例如，按下 Control-Shift-Command-3，而不是按下 Shift-Command-3。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "3"
+            ]
+          ],
+          "section" : "查找截屏"
+        },
+        {
+          "combo" : "Command-Shift-空格键",
+          "description" : "在 macOS 27 Golden Gate 或更高版本中，如果 Siri AI（Beta ）已打开，你可以就 Mac 屏幕上的内容向 Siri 提问。按下 Command-Shift-空格键可询问有关当前活跃窗口的问题，或按下 Command-Shift-6 询问屏幕上的某个部分。通过 Siri AI 了解 Mac 屏幕上的内容。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "Space"
+            ]
+          ],
+          "section" : "进一步了解"
+        },
+        {
+          "combo" : "Command-Shift-6",
+          "description" : "在 macOS 27 Golden Gate 或更高版本中，如果 Siri AI（Beta ）已打开，你可以就 Mac 屏幕上的内容向 Siri 提问。按下 Command-Shift-空格键可询问有关当前活跃窗口的问题，或按下 Command-Shift-6 询问屏幕上的某个部分。通过 Siri AI 了解 Mac 屏幕上的内容。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "6"
+            ]
+          ],
+          "section" : "进一步了解"
+        },
+        {
+          "combo" : "Control + 截屏组合键（Shift-Command-3/4/5）",
+          "description" : "要将截屏保存到剪贴板，而不是桌面，请按住 Control 键点按屏幕角落出现的截屏缩略图，然后从出现的快捷菜单中选取“保存到剪贴板”。或者，按下 Control 键并按下用于截屏的其他按键。例如，按下 Control-Shift-Command-3，而不是按下 Shift-Command-3。",
+          "keys" : [
+            [
+              "⌃",
+              "⇧",
+              "⌘",
+              "3"
+            ],
+            [
+              "⌃",
+              "⇧",
+              "⌘",
+              "4"
+            ],
+            [
+              "⌃",
+              "⇧",
+              "⌘",
+              "5"
+            ]
+          ],
+          "section" : "查找截屏"
+        }
+      ],
+      "title" : "在 Mac 上截屏",
+      "updated" : "2026-09-17",
+      "url" : "https://support.apple.com/zh-cn/102646"
+    },
+    {
+      "id" : "102618",
+      "locale" : "zh-CN",
+      "publisher" : "Apple",
+      "shortcuts" : [
+        {
+          "combo" : "Shift-Command-5",
+          "description" : "同时按下这三个按键以打开“截屏”App：Shift、Command 和 5。",
+          "keys" : [
+            [
+              "⇧",
+              "⌘",
+              "5"
+            ]
+          ],
+          "section" : "使用“截屏”App"
+        },
+        {
+          "combo" : "Command-Control-Esc",
+          "description" : "要停止录制，请点按菜单栏中的“停止”按钮，或按下 Command-Control-Esc (Escape)。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "Esc"
+            ]
+          ],
+          "section" : "使用“截屏”App"
+        },
+        {
+          "combo" : "Control-Command-N",
+          "description" : "从菜单栏的“文件”菜单中，选取“新建录屏”。或者按下 Control-Command-N。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "N"
+            ]
+          ],
+          "section" : "使用 QuickTime Player"
+        },
+        {
+          "combo" : "Command-Control-Esc",
+          "description" : "要停止录制，请点按菜单栏中的“停止”按钮，或按下 Command-Control-Esc (Escape)。",
+          "keys" : [
+            [
+              "⌃",
+              "⌘",
+              "Esc"
+            ]
+          ],
+          "section" : "使用 QuickTime Player"
+        }
+      ],
+      "title" : "如何在 Mac 上录屏",
+      "updated" : "2026-09-21",
+      "url" : "https://support.apple.com/zh-cn/102618"
+    },
+    {
+      "id" : "mchlp1144",
+      "locale" : "zh-CN",
+      "publisher" : "Apple",
+      "shortcuts" : [
+        {
+          "combo" : "Return",
+          "description" : "在 Mac 上，选择项目，然后按下 Return 键。",
+          "keys" : [
+            [
+              "↩"
+            ]
+          ],
+          "section" : "给一个项目重新命名"
+        }
+      ],
+      "title" : "在 Mac 上给文件、文件夹和磁盘重新命名",
+      "updated" : "2026-12-17",
+      "url" : "https://support.apple.com/zh-cn/guide/mac-help/mchlp1144/mac"
+    },
+    {
+      "id" : "apdab672d5e9",
+      "locale" : "zh-CN",
+      "publisher" : "Apple",
+      "shortcuts" : [
+        {
+          "combo" : "显示屏亮度（F1、F2）",
+          "description" : "按下 调低显示屏亮度，或按下 调高亮度。",
+          "keys" : [
+            [
+              "F1"
+            ],
+            [
+              "F2"
+            ]
+          ],
+          "section" : "功能键"
+        },
+        {
+          "combo" : "调度中心 (F3)",
+          "description" : "按下 查看 MacBook Pro 上已打开的内容，包括所有空间和 App 窗口。 若要进一步了解调度中心，请参阅在调度中心中查看打开的窗口和空间。",
+          "keys" : [
+            [
+              "F3"
+            ]
+          ],
+          "section" : "功能键"
+        },
+        {
+          "combo" : "聚焦搜索 (F4)",
+          "description" : "按下 打开“聚焦”并搜索 MacBook Pro 上的文件和 App 等。 若要进一步了解“聚焦”，请参阅通过“聚焦”查找所需内容。",
+          "keys" : [
+            [
+              "F4"
+            ]
+          ],
+          "section" : "功能键"
+        },
+        {
+          "combo" : "听写/Siri (F5)",
+          "description" : "按下 启用“听写”，此功能让你在可键入文本的地方（例如，在“信息”、“邮件”、Pages 文稿和其他 App 中）听写文本。若要激活 Siri，请按住 ，然后立即说出请求即可。 若要进一步了解听写和 Siri，请参阅听写信息和文稿以及打开和激活 Siri。",
+          "keys" : [
+            [
+              "F5"
+            ]
+          ],
+          "section" : "功能键"
+        },
+        {
+          "combo" : "勿扰模式 (F6)",
+          "description" : "按下 打开或关闭“勿扰模式”。“勿扰模式”打开时，你在 MacBook Pro 上不会看到通知或听到通知提示音，但可以稍后在“通知中心”中查看。 若要进一步了解如何使用勿扰模式专注模式，请参阅设置专注模式。",
+          "keys" : [
+            [
+              "F6"
+            ]
+          ],
+          "section" : "功能键"
+        },
+        {
+          "combo" : "媒体（F7、F8、F9）",
+          "description" : "按下 倒回，按下 播放或暂停，或按下 快进歌曲、影片或幻灯片放映。",
+          "keys" : [
+            [
+              "F7"
+            ],
+            [
+              "F8"
+            ],
+            [
+              "F9"
+            ]
+          ],
+          "section" : "功能键"
+        },
+        {
+          "combo" : "静音 (F10)",
+          "description" : "按下 使内建扬声器、3.5 毫米耳机插孔（如外置扬声器）或蓝牙音频设备静音。",
+          "keys" : [
+            [
+              "F10"
+            ]
+          ],
+          "section" : "功能键"
+        },
+        {
+          "combo" : "音量（F11、F12）",
+          "description" : "按下 或 降低或提高内建扬声器、3.5 毫米耳机插孔（如外置扬声器）或蓝牙音频设备的音量。",
+          "keys" : [
+            [
+              "F11"
+            ],
+            [
+              "F12"
+            ]
+          ],
+          "section" : "功能键"
+        }
+      ],
+      "title" : "适用于 MacBook Pro 的妙控键盘",
+      "updated" : "2026-12-18",
+      "url" : "https://support.apple.com/zh-cn/guide/macbook-pro/apdab672d5e9/mac"
+    }
+  ]
+}

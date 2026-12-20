@@ -24,6 +24,7 @@ swiftc \
   -framework Carbon \
   -framework QuartzCore \
   "$ROOT/Sources/Models.swift" \
+  "$ROOT/Sources/OfficialData.swift" \
   "$ROOT/Sources/KeyboardLayout.swift" \
   "$ROOT/Sources/AppStore.swift" \
   "$ROOT/Sources/HotKey.swift" \

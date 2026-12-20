@@ -304,11 +304,12 @@ final class AppStore: ObservableObject {
             "command": "⌘", "cmd": "⌘",
             "option": "⌥", "opt": "⌥", "alt": "⌥",
             "control": "⌃", "ctrl": "⌃",
-            "shift": "⇧"
+            "shift": "⇧",
+            "fn": "Fn", "function": "Fn"
         ]
         let tokens = rawTokens.map { aliases[$0] ?? $0 }
 
-        let modifierTokens: Set<String> = ["⌘", "⌥", "⌃", "⇧"]
+        let modifierTokens: Set<String> = ["⌘", "⌥", "⌃", "⇧", "Fn"]
         let hasModifier = tokens.contains { modifierTokens.contains($0) }
 
         if hasModifier, tokens.allSatisfy({ isKeyLike($0) }) {
@@ -335,18 +336,20 @@ final class AppStore: ObservableObject {
             return "⌫"
         case "esc", "escape", "⎋":
             return "esc"
+        case "fn", "function":
+            return "Fn"
         default:
             return token
         }
     }
 
     private func isKeyLike(_ token: String) -> Bool {
-        let modifiers: Set<String> = ["⌘", "⌥", "⌃", "⇧"]
+        let modifiers: Set<String> = ["⌘", "⌥", "⌃", "⇧", "Fn"]
         if modifiers.contains(token) { return true }
 
         let namedKeys: Set<String> = [
             "space", "tab", "esc", "escape", "return", "enter", "delete", "backspace",
-            "1…9", "←", "→", "↑", "↓", "↩", "⌫", "⎋",
+            "1…9", "←", "→", "↑", "↓", "↩", "⌫", "⎋", "fn", "function",
             "f1", "f2", "f3", "f4", "f5", "f6", "f7", "f8", "f9", "f10", "f11", "f12"
         ]
         if namedKeys.contains(token) { return true }

@@ -139,6 +139,8 @@ enum KeyboardLayout {
                 result["shiftR"] = .alternate
             case "⌃":
                 result["ctrlL"] = .primary
+            case "Fn", "fn":
+                result["fn"] = .primary
             case "Space":
                 result["space"] = .primary
             case "Tab":

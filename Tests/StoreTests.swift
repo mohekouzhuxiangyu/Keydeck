@@ -64,7 +64,7 @@ struct StoreTests {
         // Chinese keyword search
         expectEqual(searchIDs("截图"), Set(["capture.full", "capture.area", "capture.window", "capture.toolbar", "capture.record", "capture.clipboard"]), "search 截图")
         expectEqual(searchIDs("截图 剪贴板"), Set(["capture.clipboard"]), "search multiple keywords")
-        expectEqual(searchIDs("聚焦"), Set(["basics.spotlight", "browser.addressBar"]), "search by title")
+        expectEqual(searchIDs("聚焦"), Set(["basics.spotlight", "finder.open"]), "search by title")
         expectEqual(searchIDs("访达").count, 11, "search by category")
         expect(searchIDs("不存在的快捷键").isEmpty, "search with no matches is empty")
 
@@ -73,7 +73,7 @@ struct StoreTests {
         expectEqual(searchIDs("cmd+c"), Set(["basics.copy"]), "cmd+c")
         expectEqual(searchIDs("cmd-c"), Set(["basics.copy"]), "cmd-c")
         expectEqual(searchIDs("⌘C"), Set(["basics.copy"]), "⌘C")
-        expectEqual(searchIDs("option command c"), Set(["finder.copyPath"]), "option command c")
+        expectEqual(searchIDs("option command d"), Set(["system.dock"]), "option command d")
         expectEqual(searchIDs("shift command z"), Set(["basics.redo"]), "shift command z")
         expectEqual(searchIDs("⇧⌘4"), Set(["capture.area", "capture.window"]), "⇧⌘4")
         expectEqual(searchIDs("shift command 4"), Set(["capture.area", "capture.window"]), "shift command 4")
@@ -81,8 +81,13 @@ struct StoreTests {
         expectEqual(searchIDs("option command space"), Set(["finder.open"]), "option command space")
         expectEqual(searchIDs("command q"), Set(["windows.quit"]), "command q")
         expectEqual(searchIDs("command space"), Set(["basics.spotlight"]), "command space")
+        expectEqual(searchIDs("control command space"), Set(["text.emoji"]), "control command space")
         expectEqual(searchIDs("return"), Set(["finder.rename"]), "return key alias")
-        expectEqual(searchIDs("f4"), Set(["system.launchpad"]), "function key search")
+        expectEqual(searchIDs("shift command r"), Set(["browser.reader"]), "shift command r")
+        expectEqual(searchIDs("shift command d"), Set(["browser.readingList"]), "shift command d")
+        expectEqual(searchIDs("fn shift a"), Set(["system.appsLauncher"]), "fn shift a")
+        expectEqual(searchIDs("fn delete"), Set(["text.forwardDelete"]), "fn delete")
+        expect(searchIDs("f4").isEmpty, "F4 is no longer listed as launchpad")
         expect(searchIDs("command").count > 40, "modifier-only search returns shortcuts using it")
 
         // Virtual keyboard mapping
@@ -93,6 +98,8 @@ struct StoreTests {
         expectEqual(KeyboardLayout.highlightedKeyIDs(for: ["⇧", "⌘", "Z"]), Set(["shiftL", "shiftR", "cmdL", "cmdR", "Z"]), "redo key mapping")
         expectEqual(KeyboardLayout.highlightedKeyIDs(for: ["⌥", "⌘", "Esc"]), Set(["optL", "optR", "cmdL", "cmdR", "esc"]), "force quit key mapping")
         expectEqual(KeyboardLayout.highlightedKeyIDs(for: ["⌃", "⌘", "F"]), Set(["ctrlL", "cmdL", "cmdR", "F"]), "fullscreen key mapping")
+        expectEqual(KeyboardLayout.highlightedKeyIDs(for: ["Fn", "⌫"]), Set(["fn", "delete"]), "forward delete key mapping")
+        expectEqual(KeyboardLayout.highlightedKeyIDs(for: ["Fn", "⇧", "A"]), Set(["fn", "shiftL", "shiftR", "A"]), "app launcher key mapping")
         let digitMapping = KeyboardLayout.highlightedKeyIDs(for: ["⌘", "1…9"])
         expect(digitMapping.isSuperset(of: Set(["cmdL", "cmdR", "1", "5", "9"])), "tab range lights modifier and digits")
         expectEqual(digitMapping.count, 11, "tab range lights digits 1 through 9 only")
@@ -239,6 +246,27 @@ struct StoreTests {
         fireRegisteredHotKey()
         RunLoop.current.run(until: Date().addingTimeInterval(0.15))
         expectEqual(firedCount, 1, "global hotkey callback fires")
+
+        // Official Apple shortcut snapshot
+        let projectRoot = URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent()
+            .deletingLastPathComponent()
+        let snapshotURL = projectRoot.appendingPathComponent(OfficialData.snapshotRelativePath)
+        do {
+            let snapshot = try OfficialData.loadSnapshot(at: snapshotURL)
+            expectEqual(snapshot.sources.count, 6, "official snapshot source count")
+            for source in snapshot.sources {
+                expect(!source.shortcuts.isEmpty, "official source has shortcuts: \(source.id)")
+                expect(source.url.hasPrefix("https://support.apple.com/"), "official source uses Apple Support URL: \(source.id)")
+            }
+            let report = OfficialData.verify(categories: ShortcutCatalog.categories, snapshot: snapshot)
+            expectEqual(report.shortcutCount, 64, "official verification covers every shortcut")
+            expectEqual(report.verifiedCount, 64, "all shortcuts match official keys")
+            expect(report.isValid, "catalog matches official snapshot: \(report.issues.map(\.description).joined(separator: "; "))")
+        } catch {
+            fputs("✗ Failed to load official snapshot: \(error)\n", stderr)
+            exit(1)
+        }
 
         for key in testKeys {
             defaults.removeObject(forKey: key)
